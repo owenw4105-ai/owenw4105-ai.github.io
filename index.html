@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Owen Williams, data science and accounting analytics</title>
+<meta name="description" content="Owen Williams, honors data science student at the University of Arkansas, studying accounting analytics and building sports analytics tools.">
+<meta property="og:title" content="Owen Williams">
+<meta property="og:description" content="Sports analytics projects, with the code.">
+<meta property="og:image" content="https://owenw4105-ai.github.io/assets/nba-fit-finder.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='5' fill='%230a66c2'/%3E%3Cpath d='M9 16a7 7 0 1 0 14 0a7 7 0 1 0-14 0zm4 0a3 3 0 1 1 6 0a3 3 0 1 1-6 0z' fill='white' fill-rule='evenodd'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="skip" href="#projects">Skip to content</a>
+
+<nav class="bar" aria-label="Main">
+  <div class="wrap nav">
+    <a class="brand" href="#top">Owen Williams</a>
+    <div class="links">
+      <a href="#projects">Projects</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+      <a data-link="resume" hidden>Résumé</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <h1>Owen Williams</h1>
+    <p>Honors data science student at the University of Arkansas. I study accounting analytics and build sports analytics tools.</p>
+  </div>
+</header>
+
+<main>
+  <section id="projects">
+    <div class="wrap">
+      <h2 class="sr">Projects</h2>
+      <article class="project">
+        <a class="shot" href="https://nba-team-fit-finder.streamlit.app/?team=oklahoma-city-thunder"><img src="assets/nba-fit-finder.png" width="2016" height="1260" alt="NBA Fit Finder page for the Oklahoma City Thunder, listing point-of-attack defense and shooting as thin spots"></a>
+        <div class="split">
+          <h3>NBA Fit Finder</h3>
+          <div>
+            <p>A trade-deadline tool for all 30 NBA teams. It shows where a rotation is thin, who the team could realistically get, and a trade that passes the tool’s salary-cap checks.</p>
+            <p class="soft">Python, pandas, Streamlit</p>
+            <p class="go">
+              <a class="btn" href="https://nba-team-fit-finder.streamlit.app/?team=oklahoma-city-thunder">Open the app</a>
+              <a href="https://github.com/owenw4105-ai/nba-team-fit-finder">View the code</a>
+            </p>
+          </div>
+        </div>
+      </article>
+      <article class="project">
+        <a class="shot" href="https://bracket-playbook.streamlit.app/"><img src="assets/bracket-playbook.png" width="1240" height="775" loading="lazy" alt="Bracket Playbook showing one person's set of 25 brackets, with Purdue picked as champion in bracket 1"></a>
+        <div class="split">
+          <h3>Bracket Playbook</h3>
+          <div>
+            <p>March Madness brackets for a whole group, built to work as a team. Instead of everyone picking the same favorites, it spreads the group’s brackets out to raise the odds that one of them finishes in ESPN’s top 1% or wins your pool.</p>
+            <p>It simulates the tournament 10,000 times with a win-probability model trained on 2013–2025 tournament games, estimates how the public picks, then chooses the set of brackets most likely to beat them. The group shares one link, and each person claims a set and enters it round by round.</p>
+            <p class="soft">Python, NumPy, SciPy, Streamlit, Google Sheets</p>
+            <p class="go">
+              <a class="btn" href="https://bracket-playbook.streamlit.app/">Open the app</a>
+              <a href="https://github.com/owenw4105-ai/bracket-playbook">View the code</a>
+            </p>
+          </div>
+        </div>
+      </article>
+      <div id="more" hidden>
+        <h3>More on GitHub</h3>
+        <ul id="repos"></ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="tint">
+    <div class="wrap split">
+      <h2>About</h2>
+      <div class="bio">
+        <img data-photo alt="Owen Williams" hidden>
+        <p>I’m an honors data science student at the University of Arkansas in Fayetteville, with a focus in accounting analytics. I’m also working toward eligibility for the Texas CPA exam.</p>
+        <p>Most of what I build is about sports: how rosters fit together, what players are worth, and what a team can afford. It’s where my two interests meet, since a salary cap is an accounting problem with a box score attached.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="wrap split">
+      <h2>Skills</h2>
+      <dl>
+        <div><dt>Data</dt><dd>Python, pandas, NumPy, data pipelines</dd></div>
+        <div><dt>Modeling</dt><dd>Player and team scoring models, backtesting, automated testing</dd></div>
+        <div><dt>Accounting</dt><dd>Accounting analytics, accounting information systems, SQL</dd></div>
+        <div><dt>Sports</dt><dd>NBA salary-cap rules, roster and trade analysis, Streamlit dashboards</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section id="contact" class="end">
+    <div class="wrap split">
+      <h2>Contact</h2>
+      <div>
+        <p>Questions about a project, or just want to talk sports data? I’d like to hear from you.</p>
+        <p class="ways">
+          <a data-link="email" hidden>Email</a>
+          <a data-link="linkedin" hidden>LinkedIn</a>
+          <a href="https://github.com/owenw4105-ai">GitHub</a>
+        </p>
+      </div>
+    </div>
+    <footer class="wrap">© 2026 Owen Williams</footer>
+  </section>
+</main>
+
+<script src="assets/config.js"></script>
+<script src="assets/site.js"></script>
+</body>
+</html>
